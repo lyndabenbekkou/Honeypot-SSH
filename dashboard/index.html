@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Honeypot SSH Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Honeypot SSH Dashboard</h1>
+
+    <div class="grid">
+        <div class="card">
+            <div class="number" id="total">0</div>
+            <div class="label">Total Attempts</div>
+        </div>
+        <div class="card">
+            <div class="number" id="unique-ips">0</div>
+            <div class="label">Unique IPs</div>
+        </div>
+        <div class="card">
+            <div class="number" id="top-count">0</div>
+            <div class="label">Max Attempts / IP</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Top IPs</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>IP Address</th>
+                    <th>Attempts</th>
+                    <th>Activity</th>
+                </tr>
+            </thead>
+            <tbody id="ips-table"></tbody>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>Credentials Used</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Timestamp</th>
+                    <th>IP</th>
+                    <th>Username</th>
+                    <th>Password</th>
+                </tr>
+            </thead>
+            <tbody id="credentials-table"></tbody>
+        </table>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
